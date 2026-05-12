@@ -1,6 +1,6 @@
 # 🛡️ Laboratorio 12: Arquitectura de Seguridad y Automatización
 
-- **Estudiante:** Ivan Santiago Forero Torres
+- **Estudiante:** Ivan Santiago Forero Torres, Juan Sebastian Beltrán Rodriguez, Angel Nicolas Cuervo Naranjo
 - **Institución:** Escuela Colombiana de Ingeniería Julio Garavito
 - **Materia:** Seguridad en Proyectos de Tecnología de Información (SPTI)
 - **Fecha:** Mayo 2026
